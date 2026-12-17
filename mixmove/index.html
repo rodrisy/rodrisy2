@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rodrigo Sánchez — MixMove</title>
+    <link rel="icon" type="image/svg+xml" href="../img/favicon-r.svg">
+    <meta name="description" content="MixMove: Move playlists between Spotify and Apple Music.">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,700;0,900;1,300;1,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        .legal-content { max-width: 800px; margin: 0 auto; line-height: 1.8; color: var(--text-color); }
+        .legal-section { margin-bottom: 2rem; }
+        .legal-section h2 { font-family: "Fraunces", serif; font-size: 1.3rem; font-weight: 700; margin-bottom: 1rem; color: var(--primary-color); border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem; }
+        .legal-section h3 { font-family: "Fraunces", serif; font-size: 1.05rem; font-weight: 600; margin-top: 1.25rem; margin-bottom: 0.5rem; color: var(--primary-color); }
+        .legal-section p { margin-bottom: 0.75rem; }
+        .legal-section ul, .legal-section ol { margin-left: 2rem; margin-bottom: 0.75rem; }
+        .legal-section li { margin-bottom: 0.5rem; }
+        .legal-section a, .legal-content a.inline { color: var(--accent-color); text-decoration: none; border-bottom: 1px solid var(--accent-color); }
+        .legal-section a:hover { opacity: 0.8; }
+        .legal-section a.btn { border-bottom: none; }
+        .update-date { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 2rem; }
+        .legal-note { color: var(--text-muted); font-size: 0.9rem; margin-top: 3rem; }
+        .link-list { list-style: none; margin-left: 0 !important; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar light-nav" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html">Rodrigo Sánchez</a>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="../index.html#work">Work</a></li>
+                    <li><a href="../index.html#about">About</a></li>
+                    <li><a href="../files/resume.pdf" target="_blank">Resume</a></li>
+                    <li><a href="../index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-hero mobile-hero">
+        <div class="container">
+            <a href="../mobile.html" class="page-hero-back">
+                <i class="fas fa-arrow-left"></i> Mobile projects
+            </a>
+            <h1 class="page-hero-title">
+                MixMove<br>
+                <em>Your playlists, anywhere.</em>
+            </h1>
+            <p class="page-hero-desc">Move playlists between Spotify and Apple Music in a few taps, with every song matched for you.</p>
+        </div>
+    </section>
+
+    <section class="privacy-page">
+        <div class="container">
+            <div class="legal-content">
+                <div class="legal-section">
+                    <h2>How it works</h2>
+                    <h3>1. Paste any link</h3>
+                    <p>Copy a playlist's share link from Spotify or Apple Music and paste it into MixMove, or share it straight to MixMove. No Spotify account needed.</p>
+                    <h3>2. Every song, matched</h3>
+                    <p>MixMove finds each song on the other side. Check any close calls before anything gets added.</p>
+                    <h3>3. Stays in sync</h3>
+                    <p>Turn on Keep in sync and MixMove lets you know when songs are added, so your copy never falls behind.</p>
+                </div>
+                <div class="legal-section">
+                    <h2>Features</h2>
+                    <ul>
+                        <li>Spotify to Apple Music and Apple Music to Spotify</li>
+                        <li>Works with any public playlist link, including a friend's</li>
+                        <li>Smart matching that flags close calls so you can check them</li>
+                        <li>Add to a new playlist or one you already have, without duplicates</li>
+                        <li>Keep in sync alerts when the original playlist gets new songs</li>
+                        <li>Your original playlist is never changed</li>
+                    </ul>
+                </div>
+                <div class="legal-section">
+                    <h2>Private by design</h2>
+                    <p>MixMove has no servers and no accounts. It talks directly to Spotify and Apple from your iPhone. Your Spotify sign-in is stored in the iOS Keychain, your history stays on your device, and there are no ads or tracking.</p>
+                </div>
+                <div class="legal-section">
+                    <h2>Links</h2>
+                    <ul class="link-list">
+                        <li><strong>Help &amp; FAQ:</strong> <a href="/mixmove-help/">rodrisy.com/mixmove-help</a></li>
+                        <li><strong>Support:</strong> <a href="/mixmove-support/">rodrisy.com/mixmove-support</a></li>
+                        <li><strong>Privacy Policy:</strong> <a href="/mixmove-privacy/">rodrisy.com/mixmove-privacy</a></li>
+                        <li><strong>Terms of Use:</strong> <a href="/mixmove-terms/">rodrisy.com/mixmove-terms</a></li>
+                    </ul>
+                    <p>Requires iOS 17 or later.</p>
+                </div>
+                <p style="margin-top:2rem;"><span class="btn btn-primary" style="opacity:.6;cursor:default;"><i class="fab fa-apple"></i> Coming soon to the App Store</span></p>
+                <p class="legal-note">Spotify is a trademark of Spotify AB. Apple Music is a trademark of Apple Inc. MixMove is not affiliated with, or endorsed by, Spotify or Apple.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>© 2026 Rodrigo Sánchez. Built with care.</p>
+                <div class="footer-socials">
+                    <a href="https://www.linkedin.com/in/rodrigo-sanchez-yuste/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/rodrisy" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.strava.com/athletes/40884787" target="_blank"><i class="fab fa-strava"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
