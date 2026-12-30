@@ -724,7 +724,7 @@ img { display: block; max-width: 100%; }
 
 .project-feature {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1.2fr 1fr;
     gap: var(--spacing-3xl);
     align-items: center;
     padding: var(--spacing-3xl) 0;
@@ -733,8 +733,8 @@ img { display: block; max-width: 100%; }
 
 .project-feature:last-child { border-bottom: none; }
 
-.project-feature.flip { direction: rtl; }
-.project-feature.flip > * { direction: ltr; }
+.project-feature.flip { grid-template-columns: 1fr 1.2fr; }
+.project-feature.flip .project-visual { order: 1; }
 
 .project-visual {
     border-radius: var(--radius-xl);
@@ -754,11 +754,8 @@ img { display: block; max-width: 100%; }
     position: relative;
 }
 
-/* Category color gradients for project visuals */
-.project-feature[data-cat="mobile"]   .project-visual-inner { background: linear-gradient(135deg, #1e3a5f, #2563eb); }
-.project-feature[data-cat="web"]      .project-visual-inner { background: linear-gradient(135deg, #3b1a5a, #9333ea); }
-.project-feature[data-cat="research"] .project-visual-inner { background: linear-gradient(135deg, #5a2800, #ea580c); }
-.project-feature[data-cat="tools"]    .project-visual-inner { background: linear-gradient(135deg, #0d3b38, #0d9488); }
+/* Each image carries its own flat background; this shows only while it loads */
+.project-visual-inner { background: #f1f1ee; }
 
 .project-visual-img {
     width: 100%;
@@ -766,13 +763,6 @@ img { display: block; max-width: 100%; }
     object-fit: cover;
     position: absolute;
     inset: 0;
-}
-
-.project-visual-img.padded-img {
-    inset: 20px;
-    width: calc(100% - 40px);
-    height: calc(100% - 40px);
-    border-radius: calc(var(--radius-xl) - 12px);
 }
 
 .privacy-actions {
@@ -879,6 +869,26 @@ img { display: block; max-width: 100%; }
     margin-bottom: var(--spacing-lg);
 }
 
+.project-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-md) var(--spacing-xl);
+    margin-bottom: var(--spacing-lg);
+}
+
+.project-stat strong {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 900;
+    line-height: 1.1;
+}
+
+.project-stat span {
+    font-size: 0.85rem;
+    color: var(--color-text-secondary);
+}
+
 .project-tags {
     display: flex;
     gap: 0.4rem;
@@ -940,26 +950,6 @@ img { display: block; max-width: 100%; }
     opacity: 0.72;
     pointer-events: none;
     filter: grayscale(0.15);
-}
-
-.unavailable-visual {
-    width: 100%;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 0.75rem;
-    background: linear-gradient(135deg, rgba(255,255,255,0.16), rgba(255,255,255,0.04));
-    color: rgba(255,255,255,0.88);
-    font-size: 1rem;
-    font-weight: 700;
-    letter-spacing: 0.03em;
-    text-transform: uppercase;
-}
-
-.unavailable-visual i {
-    font-size: 2rem;
 }
 
 /* ── All-projects grid (compact, for homepage) ──*/
@@ -1080,8 +1070,9 @@ img { display: block; max-width: 100%; }
     .about-photo-main { aspect-ratio: 3/2; }
     .about-photo-secondary { aspect-ratio: 16/7; }
     .about-stat-bar { grid-template-columns: repeat(2, 1fr); }
-    .project-feature { grid-template-columns: 1fr; }
-    .project-feature.flip { direction: ltr; }
+    .project-feature,
+    .project-feature.flip { grid-template-columns: 1fr; }
+    .project-feature.flip .project-visual { order: 0; }
 }
 
 @media (max-width: 768px) {
@@ -1456,7 +1447,7 @@ img { display: block; max-width: 100%; }
 
 .spotlight-inner {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1.2fr;
     gap: var(--spacing-3xl);
     align-items: center;
 }
@@ -1547,12 +1538,6 @@ img { display: block; max-width: 100%; }
     height: 100%;
     object-fit: cover;
 }
-
-/* category colour gradients for spotlight */
-.mobile-page   .spotlight-visual-inner { background: linear-gradient(135deg, #0f2447, #1d4ed8); }
-.web-page      .spotlight-visual-inner { background: linear-gradient(135deg, #2e1050, #7c3aed); }
-.research-page .spotlight-visual-inner { background: linear-gradient(135deg, #431407, #c2410c); }
-.tools-page    .spotlight-visual-inner { background: linear-gradient(135deg, #042f2e, #0f766e); }
 
 @media (max-width: 768px) {
     .spotlight-inner { grid-template-columns: 1fr; }
